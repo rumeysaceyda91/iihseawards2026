@@ -1,0 +1,22 @@
+[17:43:45] State: building_queue
+[17:43:45] Starting export (queue build)...
+[17:43:49] Exporting: http://localhost/IIHSEOdulleri2026/en/
+[17:43:55] Saved HTML for: http://localhost/IIHSEOdulleri2026/en/ (assets queued: 38)
+[17:43:55] Exporting: http://localhost/IIHSEOdulleri2026/en/elementor-1491/
+[17:44:00] Saved HTML for: http://localhost/IIHSEOdulleri2026/en/elementor-1491/ (assets queued: 34)
+[17:44:00] Exporting: http://localhost/IIHSEOdulleri2026/faq/
+[17:44:04] Saved HTML for: http://localhost/IIHSEOdulleri2026/faq/ (assets queued: 35)
+[17:44:04] Exporting: http://localhost/IIHSEOdulleri2026/categories/
+[17:44:08] Saved HTML for: http://localhost/IIHSEOdulleri2026/categories/ (assets queued: 38)
+[17:44:08] Exporting: http://localhost/IIHSEOdulleri2026/kategoriler/
+[17:44:12] Saved HTML for: http://localhost/IIHSEOdulleri2026/kategoriler/ (assets queued: 38)
+[17:44:22] URL export finished. Downloading assets...
+[17:44:22] Assets progress: 30/83 (failed 0)
+[17:45:14] Assets progress: 60/84 (failed 0)
+[17:45:16] Assets finished. Finalizing export...
+[17:45:16] URLs progress: 5/5 (failed 0)
+[17:45:16] URLs exported: 5/5 (failed 0)
+[17:45:16] Assets downloaded: 84/84 (failed 0)
+[17:45:17] ZIP created: 1 part(s) ready for download.
+[17:45:17] ZIP part 1/1: wp-to-html-iihse-odulleri-2026-20260426-204516.zip (76 files, 4.11 MB)
+[17:45:19] Export report sent to API (completed).
